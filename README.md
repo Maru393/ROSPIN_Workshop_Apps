@@ -50,3 +50,5 @@ Contains modified Copernicus Sentinel-2 data (2026), read from the public Earth 
 ## Contributing and license
 
 [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+
+The application can be built and tested locally using Docker Compose.
